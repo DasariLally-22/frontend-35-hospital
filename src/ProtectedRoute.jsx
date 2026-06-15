@@ -8,6 +8,7 @@ export default function ProtectedRoute(props) {
   return (
     <div>
       <h1>Please login first</h1>
+      <h2>did u login</h2>
     </div>
   )
 }
